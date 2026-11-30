@@ -11,18 +11,18 @@
   },
   "dependencies": {
     "@bursar/x402": "workspace:*",
-    "@x402/core": "2.28.0",
-    "@x402/evm": "2.28.0",
-    "@x402/express": "2.28.0",
-    "@x402/fetch": "2.28.0",
-    "@x402/paywall": "2.28.0",
+    "@x402/core": "2.32.0",
+    "@x402/evm": "2.32.0",
+    "@x402/express": "2.32.0",
+    "@x402/fetch": "2.32.0",
+    "@x402/paywall": "2.32.0",
     "express": "4.22.1",
-    "viem": "2.56.3"
+    "viem": "2.58.8"
   },
   "devDependencies": {
     "@types/express": "4.17.25",
-    "@types/node": "22.20.2",
-    "tsx": "4.23.13",
+    "@types/node": "22.20.7",
+    "tsx": "4.23.15",
     "typescript": "5.9.3"
   },
   "engines": {
